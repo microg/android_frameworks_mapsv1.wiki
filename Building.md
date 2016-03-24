@@ -17,7 +17,7 @@ Now add the following to the `local.properties` of this project:
 Building using Gradle
 ---------------------
 
-To build the Maps API library you can use the following command:
+To build MapsV1 library you can use the following command:
 
     ./gradlew :mapsv1-flashable:assembleRelease
 
