@@ -4,7 +4,7 @@ You can find the latest release build on the [release page](https://github.com/m
 
 Installation via recovery
 -------------------------
-Download or build `mapsv1.flashable.zip` on you device and reboot into recovery mode. Install the Zip file as you do with a ROM (but do not wipe the system beforehand).
+Download or build `mapsv1.flashable.zip` on you device and reboot into recovery mode. Install the Zip file as you do with a ROM (but do not wipe the system beforehand) and reboot the system afterwards.
 
 Installation via adb
 --------------------
